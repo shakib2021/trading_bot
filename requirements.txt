@@ -1,0 +1,10 @@
+ccxt
+pandas
+numpy
+requests
+python-telegram-bot
+beautifulsoup4
+python-dotenv
+
+# AI (DeepSeek via OpenAI-compatible client)
+openai
